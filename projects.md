@@ -1,3 +1,11 @@
+# [Dotfiles]()
+
+[Github](https://github.com/rberenguel/dotfiles)
+
+zsh, git and tmux configuration with vim mode, fake typing for live demos, notification hooks, screensavers, and a Universal Hint Manager.
+
+#202003
+
 # [Destrier](https://mostlymaths.net/destrier)
 
 [Github](https://github.com/rberenguel/destrier)
@@ -1474,3 +1482,129 @@ An interactive LSDJ instrument workbench and sound reference tool. Live Web Audi
 
 #pwa
 #202608.2
+
+# [Lateral Thinking Engine]()
+
+[Github](https://github.com/rberenguel/esp32s3-amo)
+
+A handheld creative-unblocking device on an ESP32-S3 AMOLED. Six offline modes — tarot, semantic collision, socratic provocation — to unblock creative problems.
+
+#esp32
+#c++
+#wip
+#202609.0
+
+# [unnamed]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/tower)
+
+A synthwave tower defense on a procedural grid. Deploy obelisks, mortars, ray prisms and power pylons to survive incursions.
+
+#pwa
+#game
+#wip
+#mobile
+#202610.0
+
+# [Prism]()
+
+[Github](https://github.com/rberenguel/prism)
+[Play](https://mostlymaths.net/prism)
+
+A 2D atmospheric physics platformer facing colossal geometric entities. Slingshot locomotion, bullet-time archery, and kinetic aerial slashes in a minimal vector world.
+
+#game
+#pwa
+#wip
+#mobile
+#202610.1
+
+# [Stringy]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Use](https://mostlymaths.net/misc-pwas/stringy)
+
+A browser-based needlepoint and string art studio. Place holes, thread patterns, and export your designs.
+
+#pwa
+#wip
+#202610.2
+
+# [Spin]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/spin)
+
+A card-driven tennis game. Play points against a CPU opponent by managing stamina and court position through a hand of ability cards.
+
+![icon,#000000](media/spin.png)
+
+#game
+#pwa
+#mobile
+#wip
+#202610.3
+
+# [Drawhat]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Use](https://mostlymaths.net/misc-pwas/drawhat)
+
+A daily drawing prompt generator. Get an object, a scene, and a quality to spark your sketching session.
+
+#pwa
+#mobile
+#202610.4
+
+# [Etching]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/etching)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+Procedural landscape etchings with layered mountains, clouds, and sun. Multiple palettes.
+
+![](media/etching.png)
+
+#202610.5
+
+# [Constellation]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/constellation)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+Procedural constellation charts with generated Latin names and decorative borders. Multiple palettes.
+
+![](media/constellation.png)
+
+#202610.6
+
+# [Fantasy Map]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/map)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+Procedural fantasy atlas maps with coastlines, rivers, mountains, forests, settlements, and sea monsters. Multiple palettes.
+
+![](media/map.png)
+
+#202610.7
+
+# [Topography]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/topography)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+Procedural relief topography with elevation contours and named geographic features. Multiple palettes.
+
+![](media/topography.png)
+
+#202610.8
