@@ -1485,7 +1485,7 @@ An interactive LSDJ instrument workbench and sound reference tool. Live Web Audi
 
 # [Lateral Thinking Engine]()
 
-[Github](https://github.com/rberenguel/esp32s3-amo)
+[Github](https://github.com/rberenguel/lateral-thinking-engine)
 
 A handheld creative-unblocking device on an ESP32-S3 AMOLED. Six offline modes — tarot, semantic collision, socratic provocation — to unblock creative problems.
 
@@ -1608,3 +1608,77 @@ Procedural relief topography with elevation contours and named geographic featur
 ![](media/topography.png)
 
 #202610.8
+
+# [Inkflow]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/inkflow)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+A WebGL2 flowing pigment network driven by 60,000 physarum-like agents depositing soft-brush pigment with absorption palettes, fluid advection, and diffusion. Multiple palettes.
+
+#202610.9
+
+# [Flora]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/flora)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+Procedural illuminated-manuscript botanical pages ported from <code>tikz-flora</code>. Grows sprigs, flowers, leaves, and ornaments around a Fraktur Markov-generated text block on grained paper. Multiple palettes.
+
+#202610.10
+
+# [Presto Touch HID]()
+
+[Github](https://github.com/rberenguel/presto-touch-deck)
+
+Turns a Pimoroni Presto into a zero-latency USB HID macro deck with two-way Web Bluetooth (Nordic UART) and an on-device Wi-Fi AP editor for deck configs. Includes a companion Chrome extension for syncing workspace state and unread badges.
+
+#micropython
+#pico
+#chrome-extension
+#202611.0
+
+# [Alien]()
+
+[Github](https://github.com/rberenguel/nt)
+[Play](https://mostlymaths.net/nt/extras/alien)
+
+Part of <a href="https://mostlymaths.net/nt">NT</a>.
+
+A WebGL2 artificial-life ecosystem simulator. Multicellular bonded organisms evolve through mutation and genetic crossover with predator/prey dynamics, a live Lotka-Volterra population chart, and persistent/exportable world snapshots.
+
+#202611.1
+
+# [Backgammon]()
+
+[Github](https://github.com/rberenguel/backgammon)
+[Play](https://mostlymaths.net/backgammon/web)
+
+A portable C++17 Backgammon engine powered by a clean-room MIT-licensed TD-Gammon v2 dual-network evaluator and exact 6-checker bear-off table. Compiles to both an offline WebAssembly PWA (with Doubling Cube, match play, and an Equity Coach) and standalone Xteink X4 (ESP32-C3 e-ink) firmware.
+
+![icon,#e6e6e6](media/backgammon.png)
+
+#game
+#pwa
+#mobile
+#c++
+#esp32
+#202611.2
+
+# [MARS]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/mars)
+
+A minimalistic Core War (ICWS '94) simulator PWA powered by a standalone freestanding C11 WebAssembly engine. Features a 60 FPS core visualizer, Redcode editor with live validation, classic warrior library, multi-warrior matches, and a playable Learn Studio.
+
+![icon,#08090d](media/mars.png)
+
+#game
+#pwa
+#mobile
+#202611.3
