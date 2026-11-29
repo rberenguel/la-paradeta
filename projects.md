@@ -1682,3 +1682,17 @@ A minimalistic Core War (ICWS '94) simulator PWA powered by a standalone freesta
 #pwa
 #mobile
 #202611.3
+
+# [TSUBA]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/tsuba)
+
+A portrait 3D samurai sword-dueling game built with Three.js. Features swipe cuts, cross-swipe momentum parrying, guarding, thrusts, and lower-screen touch footwork.
+
+![](media/tsuba.png)
+
+#game
+#pwa
+#mobile
+#202611.4
