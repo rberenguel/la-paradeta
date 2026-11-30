@@ -1369,9 +1369,9 @@ A raylib pipeline proof-of-concept and game template for Mac, WASM, and Miyoo A3
 [Github](https://github.com/rberenguel/mica)
 [Play](https://mostlymaths.net/mica/llm)
 
-A ~5.4M parameter hand-crafted Transformer trained on hardboiled detective fiction, with an origami weight-sharing scheme, heterogeneous attention heads, and a browser-based ONNX demo.
+A 4.85M-parameter Convergent Looped Transformer trained 100% from scratch on Project Gutenberg and 1920s hardboiled detective fiction — with Engram lexical hash memory, fused multi-resolution attention, Muon + co-evolving critic RL, and an in-browser ONNX 1928 typewriter demo (plus workbench and token-trace visualiser).
 
-![](media/mica.png)
+![](media/mica_typewriter.jpg)
 
 #llm
 #202605.4
