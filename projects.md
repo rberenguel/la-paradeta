@@ -1685,10 +1685,10 @@ A minimalistic Core War (ICWS '94) simulator PWA powered by a standalone freesta
 
 # [TSUBA]()
 
-[Github](https://github.com/rberenguel/misc-pwas)
-[Play](https://mostlymaths.net/misc-pwas/tsuba)
+[Github](https://github.com/rberenguel/tsuba)
+[Play](https://mostlymaths.net/tsuba)
 
-A portrait 3D samurai sword-dueling game built with Three.js. Features swipe cuts, cross-swipe momentum parrying, guarding, thrusts, and lower-screen touch footwork.
+A 3D samurai sword-dueling roguelike built with Three.js for mobile, desktop, and Meta Quest WebXR. Features swipe cuts, cross-swipe momentum parrying, 1v1 and 2v1 duels, between-wave blades and techniques, and exportable Xuan-paper sumi-e battle scrolls.
 
 ![](media/tsuba.png)
 
@@ -1696,3 +1696,16 @@ A portrait 3D samurai sword-dueling game built with Three.js. Features swipe cut
 #pwa
 #mobile
 #202611.4
+
+# [pxlhlpr]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Use](https://mostlymaths.net/misc-pwas/pxlhlpr)
+
+A mobile-friendly pixel art reference cropper and Canon SELPHY print mat calculator. Frame a reference photo to your drawing dimensions, preview pre-blurred downsampling, isolate and export original high-res study cuts, and compute centered postcard margins for borderless prints.
+
+![](media/pxlhlpr.png)
+
+#pwa
+#mobile
+#202612.0
