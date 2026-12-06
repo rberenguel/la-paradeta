@@ -1669,6 +1669,21 @@ A portable C++17 Backgammon engine powered by a clean-room MIT-licensed TD-Gammo
 #esp32
 #202611.2
 
+# [Hex]()
+
+[Github](https://github.com/rberenguel/hex)
+[Play](https://mostlymaths.net/hex/web)
+
+A portable C++17 Hex engine powered by a clean-room MIT-licensed AlphaZero-Mini 7-tap Hex-grid ResNet combined with MoHex-style MCTS+RAVE, 2-bridge save-bridge playouts, and exact dead-cell pruning. Compiles to a 45 KB offline WebAssembly PWA with the Swap rule, a Super Coach with an exact virtual-connection prover, inline tactical templates, and interactive post-game review.
+
+![icon,#e6e6e6](media/hex.png)
+
+#game
+#pwa
+#mobile
+#c++
+#202611.3
+
 # [MARS]()
 
 [Github](https://github.com/rberenguel/misc-pwas)
@@ -1681,7 +1696,7 @@ A minimalistic Core War (ICWS '94) simulator PWA powered by a standalone freesta
 #game
 #pwa
 #mobile
-#202611.3
+#202611.4
 
 # [TSUBA]()
 
@@ -1695,7 +1710,20 @@ A 3D samurai sword-dueling roguelike built with Three.js for mobile, desktop, an
 #game
 #pwa
 #mobile
-#202611.4
+#202611.5
+
+# [Quadrets]()
+
+[Github](https://github.com/rberenguel/quadrets)
+[Visit](https://mostlymaths.net/quadrets)
+
+A 3D virtual museum for my pixel art built with Three.js for desktop, mobile, and Meta Quest WebXR. Styled with stark white-and-ink cel-shaded architecture, curated across two themed floors with a walkable botanical garden, chronological tour, gallery benches, making-of timelapses playable directly on the walls, and a hidden secret room.
+
+![](media/quadrets.png)
+
+#pwa
+#mobile
+#202611.6
 
 # [pxlhlpr]()
 
