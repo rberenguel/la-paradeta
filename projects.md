@@ -1737,3 +1737,13 @@ A mobile-friendly pixel art reference cropper and Canon SELPHY print mat calcula
 #pwa
 #mobile
 #202612.0
+
+# [ves-a]()
+
+[Github](https://github.com/rberenguel/ves-a)
+
+A ground-up v2.0 rewrite of my 2024 Raspberry Pi Pico W <code>go/</code> shortlink redirector. Where the original still needed a separate DNS resolver running on a Mac or Pi-hole, this version is completely self-contained in MicroPython: a single non-blocking loop serving both HTTP redirects and a split-horizon UDP DNS passthrough with TTL caching, 1.1.1.1/8.8.8.8 failover, a dark-mode <code>go/admin</code> UI, Safari Quick Website Search support (<code>go.</code> / <code>ves</code>), and hardware watchdog recovery.
+
+#pico
+#micropython
+#202612.1
