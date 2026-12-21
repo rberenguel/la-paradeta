@@ -1825,3 +1825,17 @@ An unofficial WebAssembly and offline iPad PWA port of <a href="https://github.c
 #pwa
 #mobile
 #202612.7
+
+# [fcuk]()
+
+[Github](https://github.com/rberenguel/misc-pwas/tree/main/fcuk)
+[Use](https://mostlymaths.net/misc-pwas/fcuk)
+
+Given any word (or initials + `♥`, or two names in the same sky), projects real 3D ESA Gaia DR3 + HYG Milky Way star catalogs as seen from other star systems, recomputes true apparent magnitudes, and searches for a star whose night sky spells it. Runs a 2D FFT Normalized Cross-Correlation + Gabriel-Gestalt proximity engine compiled to WebAssembly across Web Workers (with a native Rust CLI and 3D parallax optimizer), instant pre-baked Hall of Fame discoveries, a 360° couples sky radar, and 2400×1800 observatory poster PNG export.
+
+![](media/fcuk.png)
+
+#pwa
+#rust
+#wasm
+#202612.8
