@@ -1818,7 +1818,7 @@ A ground-up Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first
 [Github](https://github.com/rberenguel/misc-pwas/tree/main/dust3d-wasm)
 [Use](https://mostlymaths.net/misc-pwas/dust3d-wasm)
 
-An unofficial WebAssembly and offline iPad PWA port of [Dust3D](https://github.com/huxingyi/dust3d), running the upstream C++17 modeling, rigging, and procedural animation engine behind a custom touch-friendly Three.js UI. Includes turnaround sheet tracing, STL/GLB/OBJ/DS3 export, and an experimental low-poly papercraft cut-sheet generator.
+An unofficial WebAssembly and offline iPad PWA port of <a href="https://github.com/huxingyi/dust3d">Dust3D</a>, running the upstream C++17 modeling, rigging, and procedural animation engine behind a custom touch-friendly Three.js UI. Includes turnaround sheet tracing, STL/GLB/OBJ/DS3 export, and an experimental low-poly papercraft cut-sheet generator.
 
 ![](media/dust3d-wasm.png)
 
