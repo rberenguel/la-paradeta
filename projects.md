@@ -1754,7 +1754,7 @@ Dual-wing coastal flight built with Three.js — left thumb controls the left wi
 
 [Github](https://github.com/rberenguel/ves-a)
 
-A ground-up v2.0 rewrite of my 2024 Raspberry Pi Pico W <code>go/</code> shortlink redirector. Where the original still needed a separate DNS resolver running on a Mac or Pi-hole, this version is completely self-contained in MicroPython: a single non-blocking loop serving both HTTP redirects and a split-horizon UDP DNS passthrough with TTL caching, 1.1.1.1/8.8.8.8 failover, a dark-mode <code>go/admin</code> UI, Safari Quick Website Search support (<code>go.</code> / <code>ves</code>), and hardware watchdog recovery.
+A new version of an older Raspberry Pi Pico W <code>go/</code> shortlink redirector. Now it also runs its own DNS passthrough on the Pico, so it no longer needs Pi-hole or a separate resolver.
 
 #pico
 #micropython
@@ -1779,7 +1779,9 @@ An incremental excavation game built with PixiJS. Carve through layered soil str
 [Github](https://github.com/rberenguel/misc-pwas)
 [Play](https://mostlymaths.net/misc-pwas/guan)
 
-A _Rymdkapsel_-inspired hexagonal frontier city-builder and raid-defense game rendered as a living Xuan-paper sumi-e scroll. Shape 4-hex land tracts into Great Walls, Imperial Cities, Canal Trade Fleets, and Terraces; balance Harvesters, Builders, Garrison, Scholars, and Imperial Jade Lancers; unearth relics and decipher four Steles — or seal a flawless Celestial Walled City — backed by generative pentatonic koto and flute music.
+A _Rymdkapsel_-inspired hexagonal frontier city-builder and raid-defense game.
+
+Expand your pass, hold off steppe raids, and decipher four ancient Steles (or wall in a whole city).
 
 ![](media/guan.jpg)
 
@@ -1792,7 +1794,7 @@ A _Rymdkapsel_-inspired hexagonal frontier city-builder and raid-defense game re
 
 [Github](https://github.com/rberenguel/misc-pwas/tree/main/tubing)
 
-A private Manifest V3 Chrome extension for YouTube that adds a fast, keyboard-friendly Shadow DOM triage workspace for Watch Later and large playlists. Uses YouTube's internal InnerTube API directly to load entire playlists without lazy-scroll friction, groups slash-named playlists into collapsible folders with own and descendant video counts, supports rapid multi-select, renaming, safe batched moves/copies/splits, 0-video playlist deletion, and saved-playlist library cleanup.
+A private Chrome extension for fast, keyboard-driven triage of YouTube Watch Later and large playlists. Uses InnerTube directly for instant full-playlist filtering, slash-grouped folders, multi-select, and safe batched moves, splits, and renames.
 
 ![](media/tubing.png)
 
@@ -1803,10 +1805,23 @@ A private Manifest V3 Chrome extension for YouTube that adds a fast, keyboard-fr
 
 [Github](https://github.com/rberenguel/baldric)
 
-A ground-up native Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first, always-on personal chief-of-staff and autonomous agent harness for Antigravity. Built around a 0-token Rust control plane (<code>baldricd</code>) with SQLite WAL + FTS5 memory, a thin persistent Switchboard Overseer across Discord spaces and Telegram threads, isolated Task Workers and cross-repo agents with direct thread patch-through, a 0-token subworker stall watchdog, two-pass nightly dreaming, daily briefs and proactive Scout sparks, deterministic <code>gnuplot</code>/SVG/Graphviz diagram rendering, and a live local Token Ledger dashboard.
+A ground-up Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first, always-on personal chief-of-staff and autonomous agent harness for Antigravity. Routes Discord spaces and Telegram threads through a thin persistent Overseer to isolated workers and cross-repo agents, backed by SQLite/FTS5 memory, nightly dreaming, daily briefs &amp; proactive sparks, and a local token ledger.
 
 ![](media/baldric.png?v=2)
 
 #rust
 #llm
 #202612.6
+
+# [Dust3D WASM]()
+
+[Github](https://github.com/rberenguel/misc-pwas/tree/main/dust3d-wasm)
+[Use](https://mostlymaths.net/misc-pwas/dust3d-wasm)
+
+An unofficial WebAssembly and offline iPad PWA port of [Dust3D](https://github.com/huxingyi/dust3d), running the upstream C++17 modeling, rigging, and procedural animation engine behind a custom touch-friendly Three.js UI. Includes turnaround sheet tracing, STL/GLB/OBJ/DS3 export, and an experimental low-poly papercraft cut-sheet generator.
+
+![](media/dust3d-wasm.png)
+
+#pwa
+#mobile
+#202612.7
