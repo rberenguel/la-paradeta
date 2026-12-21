@@ -1803,9 +1803,9 @@ A private Manifest V3 Chrome extension for YouTube that adds a fast, keyboard-fr
 
 [Github](https://github.com/rberenguel/baldric)
 
-A ground-up native Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first, always-on personal chief-of-staff and autonomous agent harness for Antigravity. Built around a 0-token Rust control plane (`baldricd`) with SQLite WAL + FTS5 memory, a thin persistent Switchboard Overseer across Discord spaces and Telegram threads, isolated Task Workers and cross-repo agents with direct thread patch-through, a 0-token subworker stall watchdog, two-pass nightly dreaming, daily briefs and proactive Scout sparks, deterministic `gnuplot`/SVG/Graphviz diagram rendering, and a live local Token Ledger dashboard.
+A ground-up native Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first, always-on personal chief-of-staff and autonomous agent harness for Antigravity. Built around a 0-token Rust control plane (<code>baldricd</code>) with SQLite WAL + FTS5 memory, a thin persistent Switchboard Overseer across Discord spaces and Telegram threads, isolated Task Workers and cross-repo agents with direct thread patch-through, a 0-token subworker stall watchdog, two-pass nightly dreaming, daily briefs and proactive Scout sparks, deterministic <code>gnuplot</code>/SVG/Graphviz diagram rendering, and a live local Token Ledger dashboard.
 
-![icon,#f4eee1](media/baldric.png)
+![](media/baldric.png?v=2)
 
 #rust
 #llm
