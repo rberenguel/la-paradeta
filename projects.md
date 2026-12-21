@@ -1747,3 +1747,28 @@ A ground-up v2.0 rewrite of my 2024 Raspberry Pi Pico W <code>go/</code> shortli
 #pico
 #micropython
 #202612.1
+
+# [GUĀN]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/guan)
+
+A _Rymdkapsel_-inspired hexagonal frontier city-builder and raid-defense game rendered as a living Xuan-paper sumi-e scroll. Shape 4-hex land tracts into Great Walls, Imperial Cities, Canal Trade Fleets, and Terraces; balance Harvesters, Builders, Garrison, Scholars, and Imperial Jade Lancers; unearth relics and decipher four Steles — or seal a flawless Celestial Walled City — backed by generative pentatonic koto and flute music.
+
+![](media/guan.jpg)
+
+#game
+#pwa
+#mobile
+#202612.2
+
+# [Tubing]()
+
+[Github](https://github.com/rberenguel/misc-pwas/tree/main/tubing)
+
+A private Manifest V3 Chrome extension for YouTube that adds a fast, keyboard-friendly Shadow DOM triage workspace for Watch Later and large playlists. Uses YouTube's internal InnerTube API directly to load entire playlists without lazy-scroll friction, groups slash-named playlists into collapsible folders with own and descendant video counts, supports rapid multi-select, renaming, safe batched moves/copies/splits, 0-video playlist deletion, and saved-playlist library cleanup.
+
+![](media/tubing.png)
+
+#chrome-extension
+#202612.3
