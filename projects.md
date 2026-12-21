@@ -999,18 +999,6 @@ A PWA based on the interaction model of Tasca, for handling "prompts or stuff I 
 #mobile
 #202603.2
 
-# [Baldric]()
-
-[Github](https://github.com/rberenguel/baldric)
-
-A Telegram bot bridge to Gemini / Claude CLI
-
-![icon,#000000](media/baldric.png)
-
-#llm
-#wip
-#202603.3
-
 # [stop]()
 
 [Github](https://github.com/rberenguel/bt/)
@@ -1712,6 +1700,16 @@ A 3D samurai sword-dueling roguelike built with Three.js for mobile, desktop, an
 #mobile
 #202611.5
 
+# [Air Deck]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Use](https://mostlymaths.net/misc-pwas/airdeck)
+
+A zero-dependency, print-exact generator for 32 × 87 mm solo card-game ruleset reference cards sized to match an Air Deck. Exports calibrated 300 DPI PNG sheets for Canon SELPHY postcard printers (with a 50 mm scale-check ruler) as well as A4 duplex and bi-fold strip layouts.
+
+#pwa
+#202611.6
+
 # [Quadrets]()
 
 [Github](https://github.com/rberenguel/quadrets)
@@ -1723,7 +1721,7 @@ A 3D virtual museum for my pixel art built with Three.js for desktop, mobile, an
 
 #pwa
 #mobile
-#202611.6
+#202611.7
 
 # [pxlhlpr]()
 
@@ -1738,6 +1736,20 @@ A mobile-friendly pixel art reference cropper and Canon SELPHY print mat calcula
 #mobile
 #202612.0
 
+# [Gavina]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/gavina)
+
+Dual-wing coastal flight built with Three.js — left thumb controls the left wing, right thumb controls the right wing. Glide, carve, flap, stoop, roll, and brake over the sea in landscape mode with minimal UI, sky palettes, and procedural audio.
+
+![](media/gavina.png)
+
+#game
+#pwa
+#mobile
+#202612.1
+
 # [ves-a]()
 
 [Github](https://github.com/rberenguel/ves-a)
@@ -1746,7 +1758,21 @@ A ground-up v2.0 rewrite of my 2024 Raspberry Pi Pico W <code>go/</code> shortli
 
 #pico
 #micropython
-#202612.1
+#202612.2
+
+# [Find It]()
+
+[Github](https://github.com/rberenguel/misc-pwas)
+[Play](https://mostlymaths.net/misc-pwas/find-it)
+
+An incremental excavation game built with PixiJS. Carve through layered soil strata using autonomous dig-bots and tactical deflectors to unearth buried Relics and Legendary Artifacts, with upgrades and offline progress.
+
+![](media/find-it.png)
+
+#game
+#pwa
+#mobile
+#202612.3
 
 # [GUĀN]()
 
@@ -1760,7 +1786,7 @@ A _Rymdkapsel_-inspired hexagonal frontier city-builder and raid-defense game re
 #game
 #pwa
 #mobile
-#202612.2
+#202612.4
 
 # [Tubing]()
 
@@ -1771,4 +1797,16 @@ A private Manifest V3 Chrome extension for YouTube that adds a fast, keyboard-fr
 ![](media/tubing.png)
 
 #chrome-extension
-#202612.3
+#202612.5
+
+# [Baldric]()
+
+[Github](https://github.com/rberenguel/baldric)
+
+A ground-up native Rust rewrite of my early 2026 Telegram CLI bridge, now a local-first, always-on personal chief-of-staff and autonomous agent harness for Antigravity. Built around a 0-token Rust control plane (`baldricd`) with SQLite WAL + FTS5 memory, a thin persistent Switchboard Overseer across Discord spaces and Telegram threads, isolated Task Workers and cross-repo agents with direct thread patch-through, a 0-token subworker stall watchdog, two-pass nightly dreaming, daily briefs and proactive Scout sparks, deterministic `gnuplot`/SVG/Graphviz diagram rendering, and a live local Token Ledger dashboard.
+
+![icon,#f4eee1](media/baldric.png)
+
+#rust
+#llm
+#202612.6
