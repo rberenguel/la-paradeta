@@ -1831,7 +1831,7 @@ An unofficial WebAssembly and offline iPad PWA port of <a href="https://github.c
 [Github](https://github.com/rberenguel/misc-pwas/tree/main/fcuk)
 [Use](https://mostlymaths.net/misc-pwas/fcuk)
 
-Given any word (or initials + `♥`, or two names in the same sky), projects real 3D ESA Gaia DR3 + HYG Milky Way star catalogs as seen from other star systems, recomputes true apparent magnitudes, and searches for a star whose night sky spells it. Runs a 2D FFT Normalized Cross-Correlation + Gabriel-Gestalt proximity engine compiled to WebAssembly across Web Workers (with a native Rust CLI and 3D parallax optimizer), instant pre-baked Hall of Fame discoveries, a 360° couples sky radar, and 2400×1800 observatory poster PNG export.
+Somewhere in the Milky Way, the night sky spells whatever word you want. Searches real 3D Gaia DR3 + HYG star catalogs from other star systems in-browser (WASM + Web Workers) to find constellations that spell words, initials + ♥, or pairs of names — and exports print-ready star-chart posters.
 
 ![](media/fcuk.png)
 
@@ -1839,3 +1839,40 @@ Given any word (or initials + `♥`, or two names in the same sky), projects rea
 #rust
 #wasm
 #202612.8
+
+# [Fermat's Last Theorem via Arithmetic Tensor Geometry]()
+
+[Github](https://github.com/rberenguel/flt-atg)
+
+A draft book presenting a self-contained proof of Fermat's Last Theorem via Arithmetic Tensor Geometry — no elliptic curves or modular forms, just undergraduate linear algebra, calculus, and basic algebra. Backed by a machine-checked Lean 4 formalization.
+
+#math
+#lean
+#wip
+#202612.9
+
+# [Orion2 Redone WASM]()
+
+[Github](https://github.com/rberenguel/misc-pwas/tree/main/orion2re-wasm)
+[Play](https://mostlymaths.net/misc-pwas/orion2re-wasm)
+
+A single-player WebAssembly and offline iPad PWA port of <a href="https://github.com/orion2re/orion2re">Orion2 Redone</a> (Master of Orion II 1.31 engine) built with Emscripten pthreads and SDL3. Loads your own MOO2 1.31 assets locally into IndexedDB with a touch-friendly iPad control bar and persistent saves.
+
+#game
+#pwa
+#mobile
+#wasm
+#wip
+#202612.10
+
+# [Pixeled]()
+
+[Github](https://github.com/rberenguel/misc-misc/tree/main/pixeled)
+
+A stripped CHDK C99 firmware mod that turns legacy Canon compacts (2004 IXUS 30 &amp; 2009 PowerShot S90) into dedicated 240×180 pixel-art cameras, inspired by <a href="https://mostlymaths.net/tessella">Tesseŀla</a>. Features a 120×90 chunky toggle, 31 Lospec palettes, and K-means / Bayer / Atkinson dithering.
+
+![](media/pixeled.png)
+
+#c
+#hardware
+#202612.11

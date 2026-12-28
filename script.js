@@ -180,28 +180,25 @@ document.addEventListener("DOMContentLoaded", () => {
     history.replaceState({}, "", url);
   };
 
+  const compareDateTags = (a, b) => {
+    if (!a || !b) return 0;
+    const [majA, minA = 0] = a.split(".").map(Number);
+    const [majB, minB = 0] = b.split(".").map(Number);
+    return majA !== majB ? majA - majB : minA - minB;
+  };
+
   const reorderAndRender = () => {
     let projectsToRender = [...allProjects];
     switch (currentSortOrder) {
       case "asc":
-        projectsToRender.sort((a, b) => {
-          const dateA = findDateTag(a);
-          const dateB = findDateTag(b);
-          console.log(dateA);
-          return !dateA || !dateB
-            ? 0
-            : parseFloat(dateA, 10) - parseFloat(dateB, 10);
-        });
+        projectsToRender.sort((a, b) =>
+          compareDateTags(findDateTag(a), findDateTag(b)),
+        );
         break;
       case "desc":
-        projectsToRender.sort((a, b) => {
-          const dateA = findDateTag(a);
-          const dateB = findDateTag(b);
-          console.log(dateA);
-          return !dateA || !dateB
-            ? 0
-            : parseFloat(dateB, 10) - parseFloat(dateA, 10);
-        });
+        projectsToRender.sort((a, b) =>
+          compareDateTags(findDateTag(b), findDateTag(a)),
+        );
         break;
       default:
         for (let i = projectsToRender.length - 1; i > 0; i--) {
