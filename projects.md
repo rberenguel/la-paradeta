@@ -1876,3 +1876,17 @@ A stripped CHDK C99 firmware mod that turns legacy Canon compacts (2004 IXUS 30 
 #c
 #hardware
 #202612.11
+
+# [pipix]()
+
+[Github](https://github.com/rberenguel/misc-pwas/tree/main/pipix)
+[Use](https://mostlymaths.net/misc-pwas/pipix)
+
+Spell a phrase or draw a pixel icon and hunt for its exact binary pattern hidden inside the digits of π. Searches up to 1 billion bits in-browser using WASM SIMD, WebGPU, and Web Workers, proves every hit from scratch with an independent Bellard BBP verifier, and exports print-ready posters.
+
+![](media/pipix.png)
+
+#pwa
+#wasm
+#math
+#202612.12
