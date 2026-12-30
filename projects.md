@@ -1895,7 +1895,7 @@ Spell a phrase or draw a pixel icon and hunt for its exact binary pattern hidden
 
 [Github](https://github.com/rberenguel/intercalat)
 
-A zero-dependency Rust CLI and strict-sequential LLM workflow (run from within Antigravity) that turns any English Standard Ebooks repo or DRM-free EPUB into a progressive English → German EPUB for vocabulary immersion. Starts with clean English and ramps through three linguistic phases (word/noun-phrase weave with article/pronoun flipping and staged prepositions → German clauses → 100% natural German in the final chapter), enforces sticky vocabulary across chapters via a deterministic lemmatized ledger, appends spoiler-free chapter progress stats, and packages minimal EPUB 2.0 files tuned for the 3.97" BOOX Picco e-reader.
+A Rust CLI and LLM workflow run from within Antigravity that turns any English EPUB into a progressive English → German book. Ramps chapter by chapter from English to full German with sticky vocabulary tracking, packaged for the BOOX Picco.
 
 #rust
 #llm
