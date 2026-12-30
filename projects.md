@@ -1900,3 +1900,14 @@ A Rust CLI and LLM workflow run from within Antigravity that turns any English E
 #rust
 #llm
 #202612.13
+
+# [knob-pomo]()
+
+[Github](https://github.com/rberenguel/misc-misc/tree/main/knob-pomo)
+
+Standalone Pomodoro, stacked timers, stopwatch, and zen color-path desk lamp firmware for the round Waveshare ESP32-S3-Knob-Touch-LCD-1.8 rotary display. Built in C++ with subtle DRV2605 LRA haptic-only alerts and multi-day light/deep sleep (including a sleep stub for the secondary ESP32-U4WDH chip).
+
+#cpp
+#esp32
+#hardware
+#202612.14
