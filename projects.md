@@ -1911,3 +1911,13 @@ Standalone Pomodoro, stacked timers, stopwatch, and zen color-path desk lamp fir
 #esp32
 #hardware
 #202612.14
+
+# [olle-faces]()
+
+[Github](https://github.com/rberenguel/misc-misc/tree/main/olle-faces)
+
+Three low-power custom watch faces for the Ollee Watch (Forge / Espruino JS): a custom Pomodoro timer (1, 3, 5, 25, 50 min with a silent 4× backlight-flash mode), a silent RAM-backed timestamp logger &amp; elapsed-time face with Tetris-style 2-character labels, and an event countdown / count-up driven by phone-synced Databank entries.
+
+#js
+#hardware
+#202701.0
